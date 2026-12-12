@@ -54,8 +54,8 @@ const categoryProducts: Record<string, Product[]> = {
    descriptionEN:'Includes free spoofers and permanent premium access (€10), plus: Network Reset, IP Diagnostics, Ping & Flood / Net, DNS Configuration (DNS cache cleanup), PC Optimizer (limited options currently), PC Repair (lag and other issues), Disk Cleaner (HDD/SSD), PC Reset & Recovery, Backup & Restore and System Information.',
    image:'/images/products/utility-spoofer-suite.png',
    status:'available',
-   priceRO:'10 € (Permanent)',
-   priceEN:'€10 (Permanent)',
+   priceRO:' 50 Ron (Permanent)',
+   priceEN:' 10€ (Permanent)',
   },
  ],
 }
