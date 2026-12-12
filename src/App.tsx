@@ -13,8 +13,8 @@ const services: Service[] = [
     id:'utility-spoofer',
     image:'/images/utility-spoofer.png',
     icon:Monitor,
-    titleRO:'Spoofer & PC / Net Utility',
-    titleEN:'Spoofer & PC / Net Utility',
+    titleRO:'Spoofer & Utility Fast',
+    titleEN:'Spoofer & Utility Fast',
     descRO:'Spoofere gratuite și versiune premium permanentă (10 €), alături de utilitare complete pentru rețea, optimizare, depanare și backup PC.',
     descEN:'Free spoofers plus a permanent premium version (€10), alongside utilities for network, optimization, repair and PC backup.',
     priceRO:'10 €',
@@ -48,8 +48,8 @@ const categoryProducts: Record<string, Product[]> = {
  'utility-spoofer': [
   {
    id:'spoofer-utility-suite',
-   nameRO:'Novex Spoofer & PC/Net Suite',
-   nameEN:'Novex Spoofer & PC/Net Suite',
+   nameRO:'Spoofer & Utility Fast',
+   nameEN:'Spoofer & Utility Fast',
    descriptionRO:'Include spoofere gratuite și versiunea premium permanentă (10 €), plus: Network Reset, IP Diagnostics, Ping & Flood / Net, DNS Configuration (curățare cache DNS), PC Optimizer (număr limitat de opțiuni momentan), PC Repair (lag și alte dificultăți), Disk Cleaner (HDD/SSD), PC Reset & Recovery, Backup & Restore și System Information.',
    descriptionEN:'Includes free spoofers and permanent premium access (€10), plus: Network Reset, IP Diagnostics, Ping & Flood / Net, DNS Configuration (DNS cache cleanup), PC Optimizer (limited options currently), PC Repair (lag and other issues), Disk Cleaner (HDD/SSD), PC Reset & Recovery, Backup & Restore and System Information.',
    image:'/images/products/utility-spoofer-suite.png',
@@ -87,7 +87,7 @@ export default function App(){
   <main className="page-main">
    {page==='store'&&<section className="section services store-page" id="services">
     <div className="section-top"><div><div className="eyebrow">{t.servicesEyebrow}</div><h2>{t.servicesTitle}<br/><span>{t.servicesAccent}</span></h2></div><p>{t.servicesText}</p></div>
-    <div className="service-grid category-grid">{services.map((s,i)=>{const Icon=s.icon;return <button className="service-card category-card" key={s.id} onClick={()=>setSelected(s)}><div className="category-art"><img src={s.image} alt={locale==='RO'?s.titleRO:s.titleEN} onError={e=>{e.currentTarget.style.display='none'}}/><div className="category-art-fallback"><Icon size={42}/><span>{({streamer:'STREAMER',fivem:'FIVEM',websites:'WEBSITES','utility-spoofer':'SPOOFER & PC'} as Record<string,string>)[s.id]}</span></div><span className="category-index">CATEGORY / 0{i+1}</span></div><div className="category-info"><div><h3>{locale==='RO'?s.titleRO:s.titleEN}</h3><p>{locale==='RO'?s.descRO:s.descEN}</p></div><div className="card-bottom"><div><small>{t.from}</small><strong>{locale==='RO'?s.priceRO:s.priceEN}</strong><span className="category-product-count">{(categoryProducts[s.id]||[]).length} {locale==='RO'?'produse':'products'}</span></div><span className="details-button">{t.details}<ArrowUpRight size={16}/></span></div></div></button>})}</div>
+    <div className="service-grid category-grid">{services.map((s,i)=>{const Icon=s.icon;return <button className="service-card category-card" key={s.id} onClick={()=>setSelected(s)}><div className="category-art"><img src={s.image} alt={locale==='RO'?s.titleRO:s.titleEN} onError={e=>{e.currentTarget.style.display='none'}}/><div className="category-art-fallback"><Icon size={42}/><span>{({streamer:'STREAMER',fivem:'FIVEM',websites:'WEBSITES','utility-spoofer':'UTILITY FAST'} as Record<string,string>)[s.id]}</span></div><span className="category-index">CATEGORY / 0{i+1}</span></div><div className="category-info"><div><h3>{locale==='RO'?s.titleRO:s.titleEN}</h3><p>{locale==='RO'?s.descRO:s.descEN}</p></div><div className="card-bottom"><div><small>{t.from}</small><strong>{locale==='RO'?s.priceRO:s.priceEN}</strong><span className="category-product-count">{(categoryProducts[s.id]||[]).length} {locale==='RO'?'produse':'products'}</span></div><span className="details-button">{t.details}<ArrowUpRight size={16}/></span></div></div></button>})}</div>
     <div className="price-note"><div className="note-icon">i</div><div><b>{t.noticeTitle}</b><p>{t.notice}</p></div></div>
    </section>}
    {page==='process'&&<section className="standalone-page"><div className="eyebrow">{t.howEyebrow}</div><h1>{t.howTitle}</h1><p className="page-intro">{locale==='RO'?'Un proces simplu, de la prima discuție până la livrarea proiectului.':'A straightforward process, from the first conversation to project delivery.'}</p><div className="steps">{t.steps.map(([num,title,desc])=><div className="step" key={num}><span>{num}</span><h3>{title}</h3><p>{desc}</p></div>)}</div><div className="process-callout"><b>{locale==='RO'?'Ai deja o idee?':'Already have an idea?'}</b><p>{locale==='RO'?'Deschide un ticket și discutăm cerințele proiectului.':'Open a ticket and let’s discuss your project requirements.'}</p><button className="button-primary" onClick={openTicket}><Ticket size={15}/>{t.ticket}<ArrowUpRight size={15}/></button></div></section>}
