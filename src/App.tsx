@@ -17,8 +17,8 @@ const services: Service[] = [
     titleEN:'Spoofer & Utility Fast',
     descRO:'Spoofere gratuite și versiune premium permanentă (10 €), alături de utilitare complete pentru rețea, optimizare, depanare și backup PC.',
     descEN:'Free spoofers plus a permanent premium version (€10), alongside utilities for network, optimization, repair and PC backup.',
-    priceRO:'10 €',
-    priceEN:'€10',
+    priceRO:'50 Ron',
+    priceEN:'10€',
     detailRO:[
       'Spoofer: opțiuni gratuite și versiune premium cu utilizare permanentă (10 €)',
       'Rețea: Network Reset, IP Diagnostics, Ping & Flood / Net, DNS Configuration (și curățare cache DNS)',
