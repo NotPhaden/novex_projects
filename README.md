@@ -59,3 +59,9 @@ The five storefront categories, starting prices, descriptions and detail bullet 
 
 ## Store categories
 The storefront currently contains only Streamer Packs, FiveM Packs, and Custom Website Packs. Category artwork is included in `public/images/`. Custom Panel Packs and Systems & Dashboards have been removed.
+
+
+## Christmas Edition
+This archive includes the NOVEX winter-red seasonal styling, festive snow/sparkle accents,
+red-tinted brand assets, responsive seasonal header details, and Christmas browser metadata.
+Run `npm install` and `npm run dev` to preview locally.
