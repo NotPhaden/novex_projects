@@ -9,27 +9,6 @@ const services: Service[] = [
   { id:'streamer', image:'/images/streamer-packs.png', icon:Globe2, titleRO:'Streamer Packs', titleEN:'Streamer Packs', descRO:'Pachete de website-uri și pagini pentru streameri și creatori.', descEN:'Website and link-page packs for streamers and creators.', priceRO:'150 RON+', priceEN:'€30+', detailRO:['Design semi-custom pentru brandul tău','Pagini cu link-uri și rețele sociale','Layout responsive','Detaliile pachetului se stabilesc pe Discord'] , detailEN:['Semi-custom design for your brand','Link and social media pages','Responsive layout','Package details are agreed on Discord'] },
   { id:'fivem', image:'/images/fivem-packs.png', icon:Gamepad2, titleRO:'FiveM Packs', titleEN:'FiveM Packs', descRO:'Pachete de website-uri pentru comunități FiveM.', descEN:'Website packs for FiveM communities.', priceRO:'250 RON+', priceEN:'€50+', detailRO:['Design tematic pentru comunitatea ta','Pagini și secțiuni personalizate','Fără conectare la server','Detaliile pachetului se stabilesc pe Discord'], detailEN:['Themed design for your community','Custom pages and sections','No server integration','Package details are agreed on Discord'] },
   { id:'websites', image:'/images/custom-websites.png', icon:Code2, titleRO:'Custom Website Packs', titleEN:'Custom Website Packs', descRO:'Website-uri personalizate pentru idei și proiecte diverse.', descEN:'Custom websites for a wide range of ideas and projects.', priceRO:'200 RON+', priceEN:'€40+', detailRO:['Design și structură personalizate','Funcționalități discutate în funcție de proiect','Interfață responsive','Preț stabilit în funcție de complexitate'], detailEN:['Custom design and structure','Features scoped around your project','Responsive interface','Price based on project complexity'] },
-  {
-    id:'utility-spoofer',
-    image:'/images/utility-spoofer.png',
-    icon:Monitor,
-    titleRO:'Spoofer & Utility Fast',
-    titleEN:'Spoofer & Utility Fast',
-    descRO:'Spoofere gratuite și versiune premium permanentă (10 €), alături de utilitare complete pentru rețea, optimizare, depanare și backup PC.',
-    descEN:'Free spoofers plus a permanent premium version (€10), alongside utilities for network, optimization, repair and PC backup.',
-    priceRO:'80 Ron',
-    priceEN:'15€',
-    detailRO:[
-      'Spoofer: opțiuni gratuite și versiune premium cu utilizare permanentă (15 €)',
-      'Rețea: Network Reset, IP Diagnostics, Ping & Flood / Net, DNS Configuration (și curățare cache DNS)',
-      'PC & Sistem: PC Optimizer, PC Repair (lag și alte probleme), Disk Cleaner, System Information, PC Reset & Recovery, Backup & Restore',
-    ],
-    detailEN:[
-      'Spoofer: free options and permanent premium version (€15)',
-      'Network: Network Reset, IP Diagnostics, Ping & Flood / Net, DNS Configuration (and DNS cache flush)',
-      'PC & System: PC Optimizer, PC Repair (lag and other issues), Disk Cleaner, System Information, PC Reset & Recovery, Backup & Restore',
-    ],
-  },
 ]
 
 type Product = { id:string; nameRO:string; nameEN:string; descriptionRO:string; descriptionEN:string; image:string; status:'available'|'soon'; priceRO?:string; priceEN?:string }
@@ -45,27 +24,12 @@ const categoryProducts: Record<string, Product[]> = {
  websites: [
   { id:'website-01', nameRO:'Custom Website 01', nameEN:'Custom Website 01', descriptionRO:'Modele noi în pregătire. Revino în curând.', descriptionEN:'New designs are in preparation. Check back soon.', image:'', status:'soon' },
  ],
- 'utility-spoofer': [
-  {
-   id:'spoofer-utility-suite',
-   nameRO:'Spoofer & Utility Fast',
-   nameEN:'Spoofer & Utility Fast',
-   descriptionRO:'Include spoofere gratuite și versiunea premium permanentă (10 €), plus: Network Reset, IP Diagnostics, Ping & Flood / Net, DNS Configuration (curățare cache DNS), PC Optimizer (număr limitat de opțiuni momentan), PC Repair (lag și alte dificultăți), Disk Cleaner (HDD/SSD), PC Reset & Recovery, Backup & Restore și System Information.',
-   descriptionEN:'Includes free spoofers and permanent premium access (€10), plus: Network Reset, IP Diagnostics, Ping & Flood / Net, DNS Configuration (DNS cache cleanup), PC Optimizer (limited options currently), PC Repair (lag and other issues), Disk Cleaner (HDD/SSD), PC Reset & Recovery, Backup & Restore and System Information.',
-   image:'/images/products/utility-spoofer-suite.png',
-   status:'available',
-   priceRO:' 80 Ron (Permanent)',
-   priceEN:' 15€ (Permanent)',
-  },
- ],
 }
 
 
 // Catalogul principal NOVEX: ordinea recomandată este intenționată.
 type StoreProduct = Product & { category:'spoofer'|'games'|'sites'; numericPrice:number; isNew?:boolean; badge?:string }
 const storeProducts: StoreProduct[] = [
- { id:'spoofer-fast', nameRO:'Spoofer & Utility Fast', nameEN:'Spoofer & Utility Fast', descriptionRO:'Spoofere gratuite și premium permanent, Network Reset, IP Diagnostics, Ping & Flood / Net, DNS Configuration, PC Optimizer, PC Repair, Disk Cleaner HDD/SSD, PC Reset & Recovery, Backup & Restore și System Information.', descriptionEN:'Free and permanent premium spoofers, Network Reset, IP Diagnostics, Ping & Flood / Net, DNS Configuration, PC Optimizer, PC Repair, HDD/SSD Disk Cleaner, PC Reset & Recovery, Backup & Restore and System Information.', image:'/images/products/utility-spoofer-suite.png', status:'available', priceRO:'80 RON', priceEN:'€15', category:'spoofer', numericPrice:15, isNew:true, badge:'SPOOFER' },
- { id:'robrun-cheat', nameRO:'RobRun Cheat', nameEN:'RobRun Cheat', descriptionRO:'Acces prin 5 invitații pe Discord sau cumpărare directă la 16 RON.', descriptionEN:'Get access with 5 Discord invites or purchase directly for €3.', image:'/robrun-cheat.png', status:'available', priceRO:'5 invitații Discord / 16 RON ', priceEN:'5 Discord invites / €3', category:'games', numericPrice:3, isNew:true, badge:'GAMING' },
  { id:'streamer-pack', nameRO:'Streamer Website Pack', nameEN:'Streamer Website Pack', descriptionRO:'Pachet de website pentru streameri și creatori de conținut.', descriptionEN:'Website pack for streamers and content creators.', image:'/images/products/streamer-pack-01.png', status:'available', priceRO:'De la 150 RON', priceEN:'From €30', category:'sites', numericPrice:30, badge:'WEBSITE' },
  { id:'fivem-pack', nameRO:'FiveM Website Pack', nameEN:'FiveM Website Pack', descriptionRO:'Website pentru comunități FiveM, cu structură personalizabilă.', descriptionEN:'Website for FiveM communities with a customizable structure.', image:'/images/products/fivem-pack-01.png', status:'available', priceRO:'De la 250 RON', priceEN:'From €50', category:'sites', numericPrice:50, badge:'WEBSITE' },
  { id:'custom-websites', nameRO:'Custom Website Packs', nameEN:'Custom Website Packs', descriptionRO:'Website-uri personalizate pentru proiecte și comunități.', descriptionEN:'Custom websites for projects and communities.', image:'/images/custom-websites.png', status:'available', priceRO:'De la 200 RON', priceEN:'From €40', category:'sites', numericPrice:40, badge:'CUSTOM' },
