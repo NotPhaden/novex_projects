@@ -297,3 +297,104 @@ body{background:#050505;color:#f7f4f4}
 .store-product-card:has(.store-new-tag) .store-product-label{color:#ffb4c0}
 
 .store-product-art.image-missing::after{content:'HOOKED.AC';position:absolute;inset:0;display:grid;place-items:center;font-weight:800;letter-spacing:.18em;color:#dce7ff;background:linear-gradient(135deg,#151b2d,#293653)}
+
+
+/* NOVEX typography refinement — readable desktop and mobile text */
+:root {
+  font-family: 'DM Sans', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body, button, input, select, textarea {
+  font-family: 'DM Sans', Arial, sans-serif;
+}
+
+body { font-size: 15px; line-height: 1.65; }
+
+.store-heading h1,
+.store-hero h1,
+.store-page h2,
+.standalone-page h1,
+.category-info h3,
+.store-product-info h3,
+.detail-copy h2,
+.catalog-modal-head h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  letter-spacing: -0.5px;
+  text-transform: none;
+}
+
+.store-heading p,
+.store-hero-inner > p,
+.store-page .section-top > p,
+.category-info p,
+.store-product-info p,
+.detail-copy > p,
+.page-intro {
+  color: #c2babc;
+  font-size: 14px;
+  line-height: 1.75;
+  letter-spacing: 0;
+}
+
+.category-info h3,
+.store-product-info h3 { font-size: 16px; line-height: 1.4; font-weight: 700; }
+
+.store-product-label,
+.christmas-mark span,
+.category-index,
+.eyebrow {
+  letter-spacing: 1px;
+}
+
+.store-product-label { font-size: 10px; }
+.category-index { font-size: 10px; }
+.eyebrow { font-size: 11px; }
+
+.store-search input,
+.store-toolbar select { font-size: 14px; }
+.store-categories button { font-size: 13px; font-weight: 600; }
+.store-product-bottom b { font-size: 14px; }
+
+.details-button,
+.store-discord-note button,
+.button-primary,
+.header-ticket {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.price-note b,
+.price-note p,
+.detail-price,
+.detail-price-list,
+.detail-price-option,
+.service-modal li,
+.modal-desc,
+.modal-bottom p {
+  font-size: 13px;
+  letter-spacing: 0;
+  line-height: 1.65;
+}
+
+.detail-price-option b,
+.detail-price-option strong { font-size: 14px; }
+.footer { font-size: 12px; }
+
+/* Keep decorative micro-labels small, but never shrink reading text. */
+.store-price-tag,
+.store-new-tag,
+.stock-pill { font-size: 10px; }
+
+@media (max-width: 700px) {
+  .store-heading h1 { font-size: clamp(29px, 8vw, 36px); }
+  .category-info h3,
+  .store-product-info h3 { font-size: 14px; }
+  .category-info p,
+  .store-product-info p { font-size: 12px; line-height: 1.65; min-height: 0; }
+  .store-product-bottom b { font-size: 12px; }
+  .store-product-label { font-size: 9px; }
+  .details-button { font-size: 11px; }
+  .store-discord-note { font-size: 12px; line-height: 1.6; }
+}
