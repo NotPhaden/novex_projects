@@ -1,0 +1,126 @@
+<Window x:Class="NovaLauncher.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Novex Projects" Width="1120" Height="700" MinWidth="860" MinHeight="560"
+        WindowStartupLocation="CenterScreen" Background="#080909" Foreground="#E8E8E8"
+        FontFamily="Segoe UI" UseLayoutRounding="True">
+    <Window.Resources>
+        <SolidColorBrush x:Key="Muted" Color="#929292"/>
+        <Style TargetType="Button">
+            <Setter Property="Foreground" Value="#F4F4F4"/>
+            <Setter Property="Background" Value="#1B3294"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Padding" Value="14,9"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value><ControlTemplate TargetType="Button">
+                    <Border x:Name="Surface" Background="{TemplateBinding Background}" Padding="{TemplateBinding Padding}" CornerRadius="2">
+                        <ContentPresenter HorizontalAlignment="Left" VerticalAlignment="Center"/>
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Surface" Property="Opacity" Value=".82"/></Trigger>
+                        <Trigger Property="IsPressed" Value="True"><Setter TargetName="Surface" Property="Opacity" Value=".65"/></Trigger>
+                        <Trigger Property="IsEnabled" Value="False"><Setter TargetName="Surface" Property="Opacity" Value=".4"/></Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate></Setter.Value>
+            </Setter>
+        </Style>
+        <Style TargetType="TextBox">
+            <Setter Property="Background" Value="#080909"/>
+            <Setter Property="Foreground" Value="#EAEAEA"/>
+            <Setter Property="CaretBrush" Value="#FFFFFF"/>
+            <Setter Property="BorderBrush" Value="#292929"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Padding" Value="10,7"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+        </Style>
+    </Window.Resources>
+    <Grid Background="#080909">
+        <Canvas IsHitTestVisible="False" Opacity=".5">
+            <TextBlock Canvas.Left="275" Canvas.Top="40" Text="✳" Foreground="#777777" FontSize="13"/>
+            <TextBlock Canvas.Left="420" Canvas.Top="88" Text="✣" Foreground="#777777" FontSize="10"/>
+            <TextBlock Canvas.Left="610" Canvas.Top="32" Text="✳" Foreground="#777777" FontSize="12"/>
+            <TextBlock Canvas.Left="790" Canvas.Top="105" Text="✣" Foreground="#777777" FontSize="11"/>
+            <TextBlock Canvas.Left="930" Canvas.Top="62" Text="✳" Foreground="#777777" FontSize="12"/>
+            <TextBlock Canvas.Left="360" Canvas.Top="210" Text="✣" Foreground="#777777" FontSize="11"/>
+            <TextBlock Canvas.Left="520" Canvas.Top="275" Text="✳" Foreground="#777777" FontSize="13"/>
+            <TextBlock Canvas.Left="720" Canvas.Top="190" Text="✣" Foreground="#777777" FontSize="10"/>
+            <TextBlock Canvas.Left="875" Canvas.Top="330" Text="✳" Foreground="#777777" FontSize="12"/>
+            <TextBlock Canvas.Left="280" Canvas.Top="405" Text="✳" Foreground="#777777" FontSize="11"/>
+            <TextBlock Canvas.Left="470" Canvas.Top="480" Text="✣" Foreground="#777777" FontSize="12"/>
+            <TextBlock Canvas.Left="670" Canvas.Top="420" Text="✳" Foreground="#777777" FontSize="10"/>
+            <TextBlock Canvas.Left="1020" Canvas.Top="520" Text="✣" Foreground="#777777" FontSize="12"/>
+            <TextBlock Canvas.Left="820" Canvas.Top="590" Text="✳" Foreground="#777777" FontSize="11"/>
+            <TextBlock Canvas.Left="390" Canvas.Top="590" Text="✣" Foreground="#777777" FontSize="10"/>
+            <TextBlock Canvas.Left="570" Canvas.Top="150" Text="✳" Foreground="#777777" FontSize="10"/>
+            <TextBlock Canvas.Left="980" Canvas.Top="210" Text="✣" Foreground="#777777" FontSize="12"/>
+            <TextBlock Canvas.Left="310" Canvas.Top="320" Text="✳" Foreground="#777777" FontSize="10"/>
+            <TextBlock Canvas.Left="750" Canvas.Top="500" Text="✣" Foreground="#777777" FontSize="12"/>
+        </Canvas>
+        <Grid Margin="10" Background="#090A0A">
+            <Grid.ColumnDefinitions><ColumnDefinition Width="180"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+            <Border Grid.Column="0" BorderBrush="#252525" BorderThickness="1" Background="#090A0A">
+                <Grid>
+                    <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+                    <StackPanel Margin="8,8,8,0">
+                        <Button x:Name="ProductsNav" Content="◆  Products" HorizontalContentAlignment="Left" Click="Home_Click"/>
+                        <Button x:Name="UpdatesNav" Content="♟  Updates" Background="Transparent" Foreground="#A5A5A5" HorizontalContentAlignment="Left" Margin="0,5,0,0" Click="Library_Click"/>
+                        <Button x:Name="SettingsNav" Content="⬢  Settings" Background="Transparent" Foreground="#A5A5A5" HorizontalContentAlignment="Left" Margin="0,5,0,0" Click="Settings_Click"/>
+                    </StackPanel>
+                    <Border Grid.Row="2" BorderBrush="#252525" BorderThickness="0,1,0,0" Padding="10,10,8,12">
+                        <StackPanel>
+                            <TextBlock Text="Novex" FontSize="16" Foreground="#E5E5E5"/>
+                            <TextBlock x:Name="DeviceLabel" Text="UID: —" FontSize="11" Foreground="#A0A0A0" Margin="0,2,0,0"/>
+                            <TextBlock Text="Connection: secure" FontSize="11" Foreground="#A0A0A0" Margin="0,3,0,0"/>
+                        </StackPanel>
+                    </Border>
+                </Grid>
+            </Border>
+            <Grid Grid.Column="1" Margin="10,0,0,0">
+                <Grid.RowDefinitions><RowDefinition Height="*"/><RowDefinition Height="48"/></Grid.RowDefinitions>
+                <Grid Grid.Row="0">
+                    <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+                    <DockPanel Margin="8,8,8,12">
+                        <StackPanel>
+                            <TextBlock x:Name="PageTitle" Text="Products" FontSize="19" FontWeight="SemiBold"/>
+                            <TextBlock x:Name="PageSubtitle" Text="Your applications in one place" FontSize="11" Foreground="#8E8E8E" Margin="0,3,0,0"/>
+                        </StackPanel>
+                        <Button DockPanel.Dock="Right" Content="↻  Refresh" Background="#17191B" BorderBrush="#303030" BorderThickness="1" Click="Reload_Click"/>
+                    </DockPanel>
+                    <Grid Grid.Row="1">
+                        <ScrollViewer x:Name="ProductsView" VerticalScrollBarVisibility="Auto">
+                            <StackPanel Margin="8,0,8,8">
+                                <TextBlock Text="AVAILABLE PRODUCTS" Foreground="#B7B7B7" FontSize="10" FontWeight="Bold" Margin="0,8,0,10"/>
+                                <TextBlock x:Name="CatalogStatus" Text="Loading products..." Foreground="#B7B7B7" Margin="0,0,0,12"/>
+                                <StackPanel x:Name="AppsPanel"/>
+                            </StackPanel>
+                        </ScrollViewer>
+                        <ScrollViewer x:Name="UpdatesView" Visibility="Collapsed" VerticalScrollBarVisibility="Auto">
+                            <StackPanel Margin="8,0,8,8">
+                                <TextBlock Text="LATEST ANNOUNCEMENTS" Foreground="#B7B7B7" FontSize="10" FontWeight="Bold" Margin="0,8,0,10"/>
+                                <TextBlock x:Name="UpdatesStatus" Text="Loading updates..." Foreground="#B7B7B7" Margin="0,0,0,12"/>
+                                <StackPanel x:Name="UpdatesPanel"/>
+                            </StackPanel>
+                        </ScrollViewer>
+                        <ScrollViewer x:Name="SettingsView" Visibility="Collapsed">
+                            <StackPanel Margin="8,12">
+                                <TextBlock Text="SETTINGS" FontSize="11" FontWeight="Bold" Foreground="#B7B7B7"/>
+                                <TextBlock Text="Novex Projects keeps application licenses on this Windows profile." Foreground="#C5C5C5" TextWrapping="Wrap" Margin="0,12,0,8"/>
+                                <TextBlock x:Name="SettingsInfo" Text="License verification is performed online." Foreground="#929292" TextWrapping="Wrap"/>
+                                <Button Content="Reload catalog" HorizontalAlignment="Left" Margin="0,18,0,0" Click="Reload_Click"/>
+                            </StackPanel>
+                        </ScrollViewer>
+                    </Grid>
+                </Grid>
+                <Border Grid.Row="1" BorderBrush="#292929" BorderThickness="1" Background="#090A0A" Padding="10,0">
+                    <DockPanel VerticalAlignment="Center">
+                        <TextBlock x:Name="Footer" Text="Licenses are checked online before installation and launch." Foreground="#888888" FontSize="10" VerticalAlignment="Center"/>
+                        <TextBlock DockPanel.Dock="Right" Text="NOVEX PROJECTS" Foreground="#666666" FontSize="9" VerticalAlignment="Center"/>
+                    </DockPanel>
+                </Border>
+            </Grid>
+        </Grid>
+    </Grid>
+</Window>

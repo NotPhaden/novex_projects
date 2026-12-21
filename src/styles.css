@@ -287,3 +287,11 @@ body{background:#050505;color:#f7f4f4}
 .holiday-ribbon{background:linear-gradient(90deg,#280b13,#8e0d2b,#280b13)!important;color:#ffe5eb!important}.ribbon-snow{color:#fff!important}
 @media(max-width:900px){.store-product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.store-product-art{height:230px}}
 @media(max-width:600px){.store-page{padding:35px 17px 45px}.store-heading{align-items:flex-start}.christmas-mark{font-size:17px}.store-toolbar{grid-template-columns:1fr;gap:9px}.store-product-grid{gap:10px}.store-product-art{height:190px}.store-product-info{padding:11px;min-height:150px}.store-product-info h3{font-size:11px}.store-product-info p{font-size:9px}.store-product-bottom b{font-size:10px}.store-discord-note{align-items:flex-start;flex-wrap:wrap}.store-discord-note span{min-width:calc(100% - 35px)}.store-discord-note button{margin-left:30px}}
+
+
+/* RobRun key pricing options */
+.detail-price-list{display:grid;gap:8px;margin:20px 0;padding:14px;background:#230b11;border:1px solid #7b2033;border-radius:8px;color:#ffb4c0;font-size:8px;letter-spacing:1px}
+.detail-price-option{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 10px;border:1px solid #592536;border-radius:6px;background:#160c0f;font-size:10px;letter-spacing:0}
+.detail-price-option b{color:#f3dce1;font-size:10px;font-weight:600}
+.detail-price-option strong{color:#ff9eaa;font-size:11px;white-space:nowrap}
+.store-product-card:has(.store-new-tag) .store-product-label{color:#ffb4c0}
