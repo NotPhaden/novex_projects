@@ -295,3 +295,5 @@ body{background:#050505;color:#f7f4f4}
 .detail-price-option b{color:#f3dce1;font-size:10px;font-weight:600}
 .detail-price-option strong{color:#ff9eaa;font-size:11px;white-space:nowrap}
 .store-product-card:has(.store-new-tag) .store-product-label{color:#ffb4c0}
+
+.store-product-art.image-missing::after{content:'HOOKED.AC';position:absolute;inset:0;display:grid;place-items:center;font-weight:800;letter-spacing:.18em;color:#dce7ff;background:linear-gradient(135deg,#151b2d,#293653)}
