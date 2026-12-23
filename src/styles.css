@@ -398,3 +398,16 @@ body { font-size: 15px; line-height: 1.65; }
   .details-button { font-size: 11px; }
   .store-discord-note { font-size: 12px; line-height: 1.6; }
 }
+
+
+/* Featured NOVEX bundle */
+.store-product-featured{position:relative;border-color:#9567d8!important;background:linear-gradient(155deg,#191323,#111015 65%)!important;box-shadow:0 0 0 1px #9567d833,0 12px 34px #6d3db52b;}
+.store-product-featured:hover{border-color:#c49aff!important;box-shadow:0 14px 38px #000b,0 0 30px #9b65e94a!important;}
+.store-product-featured .store-product-art{background:radial-gradient(circle at 50% 35%,#482b70,#1a1326 62%,#0d0b12);border-bottom-color:#69459a;}
+.store-product-featured .store-price-tag{background:linear-gradient(100deg,#7445b5,#a879e7);color:#fff;letter-spacing:.35px;}
+.store-product-featured .store-featured-tag{background:linear-gradient(100deg,#c59a57,#f0d39a);color:#21170b;letter-spacing:.45px;}
+.store-product-featured .store-product-label{color:#e2caff;font-weight:900;}
+.store-product-featured .store-product-info h3{color:#eadcff;}
+.store-product-featured .store-product-bottom{border-top-color:#4a3563;}
+.store-product-featured .store-product-bottom b{color:#d8baff;}
+.store-product-featured .store-product-bottom span{background:linear-gradient(135deg,#7445b5,#a879e7);}
