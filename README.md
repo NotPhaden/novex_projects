@@ -159,3 +159,9 @@ După configurare, testează cu o aplicație de probă ZIP și o licență scurt
 6. O versiune nouă înlocuiește versiunea veche după verificarea hash-ului.
 
 Build-ul WPF trebuie compilat și testat pe Windows cu endpoint-ul Vercel real; mediul de lucru curent nu are configurarea ta Supabase/Vercel și nu poate confirma funcționarea end-to-end în contul tău.
+
+## Recent store updates
+
+- The website defaults to English on a visitor's first visit. The selected language is remembered in that browser; visitors can still switch between EN and RO.
+- Disconnect.wtf, Rob Run Ultimate, Blahhcord, Hooked.ac and Klar.gg include a Showcase button with two image slots per product.
+- Showcase images are resized and saved in the current browser's local storage. They are browser/device-specific and are not automatically shared with other visitors. For a public showcase shared across devices, connect the upload flow to a server-side storage service such as Supabase Storage.

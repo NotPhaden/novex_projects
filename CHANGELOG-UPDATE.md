@@ -25,3 +25,8 @@
 - După publicare, încearcă din nou instalarea. Dacă serverul refuză cererea, noua versiune a launcherului va afișa motivul tehnic primit de la endpoint.
 
 Nu s-a efectuat o instalare live și nu s-a verificat accesul la conturile Vercel/Supabase.
+
+## Showcase images from project folder
+- Showcase galleries now load two static images per product from `public/images/showcase/`.
+- Added `public/images/showcase/README.txt` with exact filenames for all five products.
+- To replace images, overwrite the matching PNG files and rebuild/redeploy the site.
