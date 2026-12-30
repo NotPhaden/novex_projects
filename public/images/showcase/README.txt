@@ -7,7 +7,7 @@ public/images/showcase/
 Foloseste exact numele de mai jos (JPG/PNG/WebP nu sunt interschimbabile aici;
 codul cauta exact fisierele .png):
 
-Disconnect.wtf
+Novex Cheat
   disconnect-wtf-1.png
   disconnect-wtf-2.png
 
